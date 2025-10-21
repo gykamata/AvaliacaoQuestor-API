@@ -16,7 +16,6 @@ namespace AvaliacaoQuestor.Models
         [Required]
         public decimal PercentualJuros { get; set; } 
 
-        // Propriedade de navegação para Boletos
         public ICollection<Boleto> Boletos { get; set; }
     }
 }

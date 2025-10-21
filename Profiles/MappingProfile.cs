@@ -10,9 +10,6 @@ namespace AvaliacaoQuestor.Profiles
         {
             CreateMap<BancoCadastroDTO, Banco>();
             CreateMap<BoletoCadastroDTO, Boleto>();
-
-            // Entidade -> DTO de Leitura (se necessário, você criaria DTOs de leitura específicos)
-            // Exemplo: CreateMap<Banco, BancoReadDTO>();
         }
     }
 }

@@ -65,9 +65,6 @@ namespace AvaliacaoQuestor.Controllers
 
             var boletoAjustado = _servicoBoleto.CalcularValorComJuros(boleto);
 
-            // Se desejar retornar o valor ajustado sem alterar o DB, 
-            // mapeie para um DTO de leitura aqui. 
-            // Por simplicidade, retornaremos a Entidade com o valor ajustado.
             return Ok(boletoAjustado);
         }
     }
